@@ -7,11 +7,10 @@ import { ReactiveFormsModule } from '@angular/forms';
 
 
 @Component({
-  selector: 'app-ajouter',
-  standalone: true,
-  imports: [FormsModule, RouterLink, CommonModule, ReactiveFormsModule],
-  templateUrl: './ajouter.component.html',
-  styleUrl: './ajouter.component.css'
+    selector: 'app-ajouter',
+    imports: [FormsModule, RouterLink, CommonModule, ReactiveFormsModule],
+    templateUrl: './ajouter.component.html',
+    styleUrl: './ajouter.component.css'
 })
 export class AjouterComponent implements OnInit {
 

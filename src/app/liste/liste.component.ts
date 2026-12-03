@@ -4,11 +4,10 @@ import { DataService } from '../data.service';
 import { ArticlesComponent } from '../articles/articles.component';
 
 @Component({
-  selector: 'app-liste',
-  standalone: true,
-  imports: [CommonModule, ArticlesComponent],
-  templateUrl: './liste.component.html',
-  styleUrl: './liste.component.css'
+    selector: 'app-liste',
+    imports: [CommonModule, ArticlesComponent],
+    templateUrl: './liste.component.html',
+    styleUrl: './liste.component.css'
 })
 export class ListeComponent implements OnInit {
 

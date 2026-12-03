@@ -6,11 +6,10 @@ import { RouterLink} from '@angular/router';
 import { RouterModule } from '@angular/router';
 
 @Component({
-  selector: 'app-articles',
-  standalone: true,
-  imports: [FormsModule, CommonModule, DetailComponent, RouterLink, RouterModule],
-  templateUrl: './articles.component.html',
-  styleUrl: './articles.component.css'
+    selector: 'app-articles',
+    imports: [FormsModule, CommonModule, DetailComponent, RouterLink, RouterModule],
+    templateUrl: './articles.component.html',
+    styleUrl: './articles.component.css'
 })
 export class ArticlesComponent {
   like : number = 0;
