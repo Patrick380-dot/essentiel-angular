@@ -1,4 +1,4 @@
-import { Component, OnInit } from '@angular/core';
+import { Component, OnInit, ChangeDetectionStrategy } from '@angular/core';
 import { ActivatedRoute } from '@angular/router';
 import { DataService } from '../data.service';
 
@@ -6,6 +6,7 @@ import { DataService } from '../data.service';
   selector: 'app-detail',
   standalone: true,
   templateUrl: './detail.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './detail.component.css'
 })
 export class DetailComponent implements OnInit {

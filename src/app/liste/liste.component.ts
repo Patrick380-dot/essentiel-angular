@@ -1,4 +1,4 @@
-import { Component, OnInit } from '@angular/core';
+import { Component, OnInit, ChangeDetectionStrategy } from '@angular/core';
 
 import { DataService } from '../data.service';
 import { ArticlesComponent } from '../articles/articles.component';
@@ -7,6 +7,7 @@ import { ArticlesComponent } from '../articles/articles.component';
     selector: 'app-liste',
     imports: [ArticlesComponent],
     templateUrl: './liste.component.html',
+    changeDetection: ChangeDetectionStrategy.Eager,
     styleUrl: './liste.component.css'
 })
 export class ListeComponent implements OnInit {

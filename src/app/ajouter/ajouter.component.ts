@@ -1,4 +1,4 @@
-import { Component, OnInit } from '@angular/core';
+import { Component, OnInit, ChangeDetectionStrategy } from '@angular/core';
 import { FormsModule, NgForm, FormControl } from '@angular/forms';
 import { RouterLink } from '@angular/router';
 
@@ -10,6 +10,7 @@ import { ReactiveFormsModule } from '@angular/forms';
     selector: 'app-ajouter',
     imports: [FormsModule, RouterLink, ReactiveFormsModule],
     templateUrl: './ajouter.component.html',
+    changeDetection: ChangeDetectionStrategy.Eager,
     styleUrl: './ajouter.component.css'
 })
 export class AjouterComponent implements OnInit {

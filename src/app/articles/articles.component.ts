@@ -1,4 +1,4 @@
-import { Component, Input, Output, EventEmitter } from '@angular/core';
+import { Component, Input, Output, EventEmitter, ChangeDetectionStrategy } from '@angular/core';
 import { FormsModule } from '@angular/forms';
 import { CommonModule } from '@angular/common';
 import { DetailComponent } from '../detail/detail.component';
@@ -9,6 +9,7 @@ import { RouterModule } from '@angular/router';
     selector: 'app-articles',
     imports: [FormsModule, CommonModule, DetailComponent, RouterLink, RouterModule],
     templateUrl: './articles.component.html',
+    changeDetection: ChangeDetectionStrategy.Eager,
     styleUrl: './articles.component.css'
 })
 export class ArticlesComponent {

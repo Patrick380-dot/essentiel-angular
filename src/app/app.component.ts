@@ -1,4 +1,4 @@
-import { Component, OnInit, inject, PLATFORM_ID, OnDestroy } from '@angular/core';
+import { Component, OnInit, inject, PLATFORM_ID, OnDestroy, ChangeDetectionStrategy } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
 import { ArticlesComponent } from './articles/articles.component';
 import { isPlatformBrowser } from '@angular/common';
@@ -11,6 +11,7 @@ import { filter, map } from 'rxjs/operators';
     selector: 'app-root',
     imports: [RouterOutlet, ArticlesComponent],
     templateUrl: './app.component.html',
+    changeDetection: ChangeDetectionStrategy.Eager,
     styleUrl: './app.component.css'
 })
 export class AppComponent implements OnInit, OnDestroy {
