@@ -1,11 +1,11 @@
 import { Component, OnInit } from '@angular/core';
-import { CommonModule } from '@angular/common';
+
 import { DataService } from '../data.service';
 import { ArticlesComponent } from '../articles/articles.component';
 
 @Component({
     selector: 'app-liste',
-    imports: [CommonModule, ArticlesComponent],
+    imports: [ArticlesComponent],
     templateUrl: './liste.component.html',
     styleUrl: './liste.component.css'
 })

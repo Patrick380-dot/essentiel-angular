@@ -1,13 +1,13 @@
-  <div class="alertNsg">
-    <p>
-      {{message}}
-    </p>
-  </div>
+<div class="alertNsg">
+  <p>
+    {{message}}
+  </p>
+</div>
 
-  <div class="card">
+<div class="card">
 
+  @for (element of liste; track element) {
     <app-articles
-      *ngFor = "let element of liste"
       [idArticle]="element.id"
       [titreCarte]="element.titreCarte"
       [prix]="element.prix"
@@ -17,4 +17,5 @@
       [dispo]="element.dispo"
       (info)="onAffiche($event)"
     ></app-articles>
-  </div>
+  }
+</div>

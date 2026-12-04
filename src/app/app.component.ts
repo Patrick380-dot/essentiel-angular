@@ -1,7 +1,7 @@
 import { Component, OnInit, inject, PLATFORM_ID, OnDestroy } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
 import { ArticlesComponent } from './articles/articles.component';
-import { CommonModule, isPlatformBrowser } from '@angular/common';
+import { isPlatformBrowser } from '@angular/common';
 import { DataService } from './data.service';
 import { interval, Subscription} from 'rxjs';
 import { filter, map } from 'rxjs/operators';
@@ -9,7 +9,7 @@ import { filter, map } from 'rxjs/operators';
 
 @Component({
     selector: 'app-root',
-    imports: [RouterOutlet, ArticlesComponent, CommonModule],
+    imports: [RouterOutlet, ArticlesComponent],
     templateUrl: './app.component.html',
     styleUrl: './app.component.css'
 })

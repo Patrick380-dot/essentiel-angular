@@ -1,14 +1,14 @@
 import { Component, OnInit } from '@angular/core';
 import { FormsModule, NgForm, FormControl } from '@angular/forms';
 import { RouterLink } from '@angular/router';
-import { CommonModule } from '@angular/common';
+
 import { ReactiveFormsModule } from '@angular/forms';
 
 
 
 @Component({
     selector: 'app-ajouter',
-    imports: [FormsModule, RouterLink, CommonModule, ReactiveFormsModule],
+    imports: [FormsModule, RouterLink, ReactiveFormsModule],
     templateUrl: './ajouter.component.html',
     styleUrl: './ajouter.component.css'
 })
